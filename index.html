@@ -27,12 +27,12 @@ function pay(){let chosen=songs.filter(s=>cart.includes(s.id)),amount=chosen.red
 render();
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const SUPABASE_URL = "PASTE_YOUR_PROJECT_URL_HERE";
-const SUPABASE_PUBLISHABLE_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE";
+const SUPABASE_URL = "https://jxchsoyoeexasnlfskrg.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_N-r2JkZSMERdiOlz3s5suQ_THB1tPW_";
 
 const supabaseClient = window.supabase.createClient(
-  SUPABASE_URL,"https://jxchsoyoeexasnlfskrg.supabase.co"
-  SUPABASE_PUBLISHABLE_KEY "sb_publishable_N-r2JkZSMERdiOlz3s5suQ_THB1tPW_"
+  SUPABASE_URL,
+  SUPABASE_PUBLISHABLE_KEY 
 );
 
 console.log("VIVEK MUSIC Supabase Connected");
